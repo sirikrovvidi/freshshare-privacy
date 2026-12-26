@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FreshShare Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6; max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 4rem;
+    color: #222; background: #fff;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e8e8e8; background: #141414; }
+    td, th { border-color: #333 !important; }
+    code { background: #262626; }
+  }
+  h1 { font-size: 1.75rem; }
+  h2 { margin-top: 2.25rem; font-size: 1.2rem; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: 0.93rem; }
+  th, td { border: 1px solid #ddd; padding: 0.5rem 0.6rem; text-align: left; vertical-align: top; }
+  th { font-weight: 600; }
+  code { background: #f2f2f2; padding: 0.1rem 0.3rem; border-radius: 3px; font-size: 0.9em; }
+  a { color: #2f7d4f; }
+</style>
+</head>
+<body>
+<h1>FreshShare Privacy Policy</h1>
+<p><strong>Last updated:</strong> 26 December 2026</p>
+<p>FreshShare helps neighbors share surplus food before it spoils. This policy
+explains exactly what we collect, why, who sees it, and how to delete it.</p>
+<blockquote>
+<p><strong>Before publishing:</strong> replace <code>krishna.krovvidi@gmail.com</code>, <code>Krishna Krovvidi</code> and
+<code>California, United States</code> below, then host this at a public URL. Both app stores
+require a reachable privacy policy link, and Apple checks that it loads.</p>
+</blockquote>
+<hr />
+<h2>1. What we collect</h2>
+<p><strong>You give us:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Data</th>
+<th>Why</th>
+<th>Required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Phone number</td>
+<td>Your account identifier, and how neighbors' requests reach you</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Name (first name or nickname)</td>
+<td>Shown to neighbors you exchange food with</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Home address</td>
+<td>Converted once into approximate coordinates so we can find neighbors near you</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Password</td>
+<td>Securing your account</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Grocery photos</td>
+<td>Identifying items and estimating shelf life</td>
+<td>No — items can be added by hand</td>
+</tr>
+<tr>
+<td>Pantry items and quantities</td>
+<td>Tracking freshness and what you share</td>
+<td>Yes, to use the app</td>
+</tr>
+<tr>
+<td>Groceries marked "used"</td>
+<td>Powering the Family Nutrition Index</td>
+<td>No — the feature is optional</td>
+</tr>
+<tr>
+<td>Diet and eating-pattern preference</td>
+<td>Tailoring nutrition scoring and suggestions</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Chat messages</td>
+<td>Coordinating a pickup with a neighbor</td>
+<td>No</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Collected automatically:</strong></p>
+<ul>
+<li><strong>Approximate location</strong> — derived from the address you enter at signup. We do
+  not track your device's live location, and we never collect background location.</li>
+<li><strong>Push notification token</strong> — only if you enable notifications.</li>
+<li><strong>Basic usage events</strong> — actions like "item added" or "pickup completed", used
+  to operate and improve the service.</li>
+</ul>
+<p><strong>We do not collect:</strong> contacts, precise GPS tracking, browsing history,
+advertising identifiers, or biometric data. Face ID / fingerprint unlock is
+performed entirely by your device; we never receive biometric information.</p>
+<h2>2. Third-party AI processing</h2>
+<p>Identifying groceries from a photo uses <strong>Google Vertex AI (Gemini)</strong>, a
+third-party service.</p>
+<ul>
+<li><strong>What is sent:</strong> only the photo you capture.</li>
+<li><strong>What is not sent:</strong> your name, phone number, address, or location.</li>
+<li>Photos are used to return the identification result, are <strong>not used to train
+  models</strong>, and are <strong>not retained on our servers</strong> after the scan completes.</li>
+<li>We ask for your explicit consent before the first scan. You can decline and
+  still use FreshShare by adding items manually, and you can withdraw consent
+  at any time in <strong>Account → AI photo scanning</strong>.</li>
+</ul>
+<h2>3. What neighbors can see</h2>
+<p>When an item is shared — automatically near expiry, or because you chose to
+share it — nearby users can see:</p>
+<ul>
+<li>Your first name</li>
+<li>The item, quantity and days remaining</li>
+<li>An <strong>approximate distance</strong> (for example "0.3 mi")</li>
+</ul>
+<p><strong>Neighbors never see your exact address</strong> until you accept their pickup
+request. Accepting reveals the address to that person so the handoff can happen.
+Declining reveals nothing.</p>
+<h2>4. Who we share data with</h2>
+<p>We do not sell personal data. We do not share it for advertising. We use these
+processors only to run the service:</p>
+<table>
+<thead>
+<tr>
+<th>Processor</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Google Firebase (Auth, Firestore, Storage, Cloud Functions)</td>
+<td>Accounts, data storage, backend</td>
+</tr>
+<tr>
+<td>Google Vertex AI (Gemini)</td>
+<td>Grocery photo identification</td>
+</tr>
+<tr>
+<td>Expo push service</td>
+<td>Delivering notifications</td>
+</tr>
+<tr>
+<td>Google Places / OpenStreetMap Photon</td>
+<td>Address autocomplete at signup</td>
+</tr>
+</tbody>
+</table>
+<p>We may disclose data if legally required, or to protect the safety of our users.</p>
+<h2>5. Retention and deletion</h2>
+<p>We keep your data while your account is active.</p>
+<p><strong>You can delete your account at any time</strong> in <strong>Account → Delete account</strong>.
+That permanently removes your profile, pantry, nutrition history, shared
+listings and push tokens. In-flight pickup requests are cancelled.</p>
+<p>Completed exchanges remain in the other participant's history in anonymized
+form, because that record belongs to them too.</p>
+<p>If you cannot access the app, email <strong>krishna.krovvidi@gmail.com</strong> and we will delete your
+account within 30 days.</p>
+<h2>6. Your rights</h2>
+<p>Depending on where you live, you may have the right to access, correct, export,
+delete, or restrict processing of your data, and to withdraw consent. Contact
+<strong>krishna.krovvidi@gmail.com</strong> to exercise these rights.</p>
+<h2>7. Children</h2>
+<p>FreshShare is not intended for anyone under 13, and the app is rated for teens
+and above. It involves arranging in-person food handoffs with neighbors, which
+we consider unsuitable for children. We do not knowingly collect data from
+children under 13; if we learn we have, we will delete it.</p>
+<h2>8. Food safety</h2>
+<p>FreshShare is a coordination tool. We do not inspect, handle, prepare, or
+transport food, and we make no guarantee about the safety, freshness or
+suitability of anything shared. Shelf-life estimates are informational
+approximations, not safety determinations. Users accept the in-app liability
+agreement before sharing or requesting food.</p>
+<h2>9. Nutrition information</h2>
+<p>The Family Nutrition Index is a general wellness feature. Its scores,
+suggestions and eating-pattern options describe dietary patterns associated with
+health outcomes at a population level, drawing on published guidance such as the
+World Cancer Research Fund recommendations and the MIND diet.</p>
+<p><strong>It is not medical advice, not a diagnosis, and not a treatment.</strong> No eating
+pattern prevents disease in any individual. Consult a qualified professional
+about your own health.</p>
+<h2>10. Security</h2>
+<p>Data is transmitted over TLS and stored in Google Cloud with access rules that
+restrict each user's private data to their own account. No system is perfectly
+secure, but we work to protect your information.</p>
+<h2>11. Changes</h2>
+<p>We will update this page and change the date above when this policy changes.
+Material changes will be announced in the app.</p>
+<h2>12. Contact</h2>
+<p>Krishna Krovvidi
+krishna.krovvidi@gmail.com
+Governing law: California, United States</p>
+</body>
+</html>
